@@ -2,6 +2,7 @@ export default {
   expo: {
     name: "maps",
     slug: "maps",
+    owner: "akalo06",
     version: "1.0.0",
     orientation: "portrait",
     icon: "./assets/images/icon.png",
