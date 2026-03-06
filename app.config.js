@@ -1,7 +1,7 @@
 export default {
   expo: {
-    name: "maps",
-    slug: "maps",
+    name: "mapas",
+    slug: "mapas",
     owner: "akalo06",
     version: "1.0.0",
     orientation: "portrait",
